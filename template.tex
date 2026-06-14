@@ -1,0 +1,282 @@
+\documentclass[12pt,a4paper]{article}
+
+\usepackage{fontspec}
+\setmainfont{Times New Roman}
+\usepackage[top=2.5cm,bottom=2.5cm,left=3.2cm,right=3.2cm]{geometry}
+\usepackage{setspace}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\usepackage{amsmath}
+\usepackage{caption}
+\usepackage[hidelinks]{hyperref}
+\usepackage[round,authoryear]{natbib}
+
+\onehalfspacing
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setlength{\leftmargini}{1.2cm}
+\setlength{\emergencystretch}{3em}
+\renewcommand{\arraystretch}{1.18}
+\setlength{\tabcolsep}{6pt}
+\renewcommand{\contentsname}{Contents}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+
+\definecolor{accent}{HTML}{1F4E5F}
+\definecolor{accentdark}{HTML}{163743}
+\definecolor{lightline}{HTML}{D8DEE3}
+\definecolor{soft}{HTML}{F4F7F8}
+
+\pagestyle{fancy}
+\setlength{\headheight}{24.1pt}
+\fancyhf{}
+\lhead{\small [Module Code]}
+\rhead{\small [Assignment Type]}
+\cfoot{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{lightline}\leaders\hrule height \headrulewidth\hfill}}
+
+\newcommand{\sectionbar}[1]{%
+  \phantomsection
+  \addcontentsline{toc}{section}{#1}
+  \vspace{0.8em}
+  {\large\bfseries\color{accentdark} #1}\par
+  \vspace{0.2em}
+  {\color{accent}\rule{\textwidth}{1.1pt}}
+  \vspace{0.55em}
+}
+
+\newcommand{\reportsubsection}[2]{%
+  \phantomsection
+  \addcontentsline{toc}{subsection}{#1 #2}
+  \vspace{0.35em}
+  {\bfseries #1\quad #2}\par
+  \vspace{0.2em}
+}
+
+\newcommand{\placeholder}[1]{\textnormal{[#1]}}
+
+\begin{document}
+
+\begin{titlepage}
+  \centering
+  \vspace*{1.0cm}
+  {\Large\bfseries [University Name]\par}
+  \vspace{1.3cm}
+  {\color{accent}\rule{0.78\textwidth}{1.2pt}\par}
+  \vspace{0.75cm}
+  {\LARGE\bfseries [Module Name]\par}
+  \vspace{0.45cm}
+  {\Large [Module Code]\par}
+  \vspace{0.8cm}
+  {\Large\bfseries [Assignment Title]\par}
+  \vspace{0.65cm}
+  {\color{accent}\rule{0.78\textwidth}{1.2pt}\par}
+  \vfill
+  {\bfseries Submission Details\par}
+  \vspace{0.35cm}
+  \makebox[\textwidth][c]{%
+    \begin{tabular}{>{\bfseries}r@{\hspace{1.6cm}}l}
+      Module Code & [Module Code] \\
+      Module Name & [Module Name] \\
+      Assessment & [Assessment Name] \\
+      Student Name & [Student Name] \\
+      Student ID & [Student ID] \\
+      Semester/Year & [Semester/Year] \\
+      Tutorial Group & [Tutorial Group] \\
+      Lecturer/Tutor & [Tutor Name] \\
+    \end{tabular}%
+  }
+  \vfill
+\end{titlepage}
+
+\tableofcontents
+\newpage
+
+\sectionbar{Question 1: Make-or-Buy Decision}
+
+\reportsubsection{1.1}{Scenario 1}
+
+[Enter a short explanation of the relevant cost analysis here. Explain which costs are relevant and which costs should be excluded.]
+
+\begin{table}[h]
+\centering
+\caption{Scenario 1: Relevant Cost Analysis}
+\begin{tabularx}{\textwidth}{Xrr}
+\toprule
+\textbf{Cost item} & \textbf{Make RM} & \textbf{Buy RM} \\
+\midrule
+\placeholder{Enter cost item} & \placeholder{Amount} & \placeholder{Amount} \\
+\placeholder{Enter cost item} & \placeholder{Amount} & \placeholder{Amount} \\
+\placeholder{Enter cost item} & \placeholder{Amount} & \placeholder{Amount} \\
+\midrule
+\textbf{Total relevant cost} & \textbf{\placeholder{Amount}} & \textbf{\placeholder{Amount}} \\
+\textbf{Difference} & \multicolumn{2}{r}{\textbf{\placeholder{Enter difference}}} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\textbf{Recommendation:} [Enter your recommendation and briefly justify it using the cost comparison.]
+
+\reportsubsection{1.2}{Scenario 2}
+
+[Enter a short explanation of the second scenario. Include opportunity cost, alternative use of capacity, and any additional relevant revenue or cost.]
+
+\textbf{Recommendation:} [Enter your recommendation for Scenario 2.]
+
+\begin{center}
+\captionof{table}{Scenario 2: Comparative Cost Analysis}
+{\small
+\renewcommand{\arraystretch}{1.08}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{4.8cm}>{\raggedleft\arraybackslash}p{2.2cm}>{\raggedleft\arraybackslash}p{2.4cm}>{\raggedleft\arraybackslash}X}
+\toprule
+\textbf{Item} & \textbf{Option A} & \textbf{Option B} & \textbf{Option C} \\
+ & \textbf{RM} & \textbf{RM} & \textbf{RM} \\
+\midrule
+\placeholder{Enter cost/revenue item} & \placeholder{Amount} & \placeholder{Amount} & \placeholder{Amount} \\
+\placeholder{Enter cost/revenue item} & \placeholder{Amount} & \placeholder{Amount} & \placeholder{Amount} \\
+\placeholder{Enter cost/revenue item} & \placeholder{Amount} & \placeholder{Amount} & \placeholder{Amount} \\
+\midrule
+\textbf{Net cost} & \textbf{\placeholder{Amount}} & \textbf{\placeholder{Amount}} & \textbf{\placeholder{Amount}} \\
+\bottomrule
+\end{tabularx}
+}
+\end{center}
+
+[Enter any calculation note or explanation needed for Scenario 2.]
+
+\reportsubsection{1.3}{Quantitative and Qualitative Factors}
+
+[Discuss why quantitative factors matter. Add a citation where appropriate, for example \citep{sample2024}.]
+
+\textbf{For quantitative analysis, four aspects should be considered.} [Enter the four quantitative factors and briefly connect each one to the decision.]
+
+\textbf{For qualitative analysis, four factors should be considered.} [Enter the four qualitative factors, such as supplier reliability, product quality, long-term dependence, and internal knowledge.]
+
+\textbf{Conclusion:} [Enter your balanced conclusion.]
+
+\newpage
+\sectionbar{Question 2: Balanced Scorecard and Artificial Intelligence}
+
+\reportsubsection{2.1}{Introduction}
+
+[Introduce the Balanced Scorecard and explain how AI can support it.]
+
+\begin{figure}[h]
+\centering
+\fbox{\begin{minipage}[c][6cm][c]{0.9\textwidth}
+\centering
+[Insert conceptual framework, diagram, or figure here.]
+\end{minipage}}
+\caption{Conceptual Framework of AI-Enabled Balanced Scorecard}
+\end{figure}
+
+\reportsubsection{2.2}{AI in the Financial Perspective}
+
+[Discuss how AI can support the financial perspective. Include examples such as cost trends, budget variance, forecasting, or profitability patterns.]
+
+\reportsubsection{2.3}{AI in the Customer Perspective}
+
+[Discuss how AI can support customer-related measures, such as complaints, service records, online feedback, or response time.]
+
+\reportsubsection{2.4}{AI in the Internal Business Process Perspective}
+
+[Discuss how AI can support process analysis, bottleneck detection, defect tracking, cycle time analysis, or resource efficiency.]
+
+\reportsubsection{2.5}{AI in the Learning and Growth Perspective}
+
+[Discuss employee skills, AI literacy, knowledge sharing, training, and organisational capability.]
+
+\reportsubsection{2.6}{Organisational Agility and Sustainability}
+
+[Discuss how AI-enabled BSC can support agility and long-term sustainability.]
+
+\reportsubsection{2.7}{Conclusion}
+
+[Enter a concise conclusion for Question 2.]
+
+\newpage
+\sectionbar{Question 3: Divisional Performance and Blockchain Technology}
+
+\reportsubsection{3.1}{Divisional Performance Calculations}
+
+\begin{table}[h]
+\centering
+\caption{Missing Values for Divisional Performance}
+\begin{tabularx}{\textwidth}{Xrrr}
+\toprule
+\textbf{Measure} & \textbf{Division A} & \textbf{Division B} & \textbf{Division C} \\
+\midrule
+Sales & \placeholder{Amount} & \placeholder{Amount} & \placeholder{Amount} \\
+Net operating income & \placeholder{Amount} & \placeholder{Amount} & \placeholder{Amount} \\
+Operating assets & \placeholder{Amount} & \placeholder{Amount} & \placeholder{Amount} \\
+Return on investment & \placeholder{Percentage} & \placeholder{Percentage} & \placeholder{Percentage} \\
+Return on sales & \placeholder{Percentage} & \placeholder{Percentage} & \placeholder{Percentage} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{align*}
+\text{\placeholder{Metric name}} &= \frac{\text{\placeholder{Numerator}}}{\text{\placeholder{Denominator}}} \\
+&= \frac{\placeholder{Amount}}{\placeholder{Rate}} \\
+&= \text{\textbf{\placeholder{Result}}}
+\end{align*}
+
+[Interpret the divisional performance results. Compare ratios and explain why more than one performance measure may be needed.]
+
+\reportsubsection{3.2}{Blockchain Recommendation}
+
+\noindent\textbf{Recommendation and purpose.}
+
+[Enter a recommendation on whether blockchain should be adopted and state its purpose.]
+
+\noindent\textbf{Reliability and security.}
+
+[Explain how blockchain can support reliability, traceability, security, and auditability. Add citations where appropriate.]
+
+\noindent\textbf{Efficiency and decision usefulness.}
+
+[Explain how blockchain can support reporting efficiency and decision usefulness.]
+
+\noindent\textbf{Limitations and phased implementation.}
+
+[Discuss limitations, such as scalability, privacy, implementation cost, data input accuracy, access rights, and staff training.]
+
+[Enter an overall implementation conclusion.]
+
+\newpage
+\phantomsection
+\addcontentsline{toc}{section}{References}
+{\large\bfseries References}\par
+\vspace{0.45em}
+
+{\renewcommand{\section}[2]{}
+\bibliographystyle{apalike}
+\bibliography{references}}
+
+\newpage
+\sectionbar{Appendix A: Main Literature Used}
+
+{\small
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{5.2cm}Y}
+\toprule
+\textbf{Article} & \textbf{Used for} \\
+\midrule
+\textbf{\placeholder{Author} (\placeholder{Year})} & \placeholder{Enter how this source supports the discussion.} \\
+\textbf{\placeholder{Author} (\placeholder{Year})} & \placeholder{Enter how this source supports the discussion.} \\
+\textbf{\placeholder{Author} (\placeholder{Year})} & \placeholder{Enter how this source supports the discussion.} \\
+\bottomrule
+\end{tabularx}
+}
+
+\newpage
+\sectionbar{Final Word Count and Similarity Index}
+
+\begin{tabular}{>{\bfseries}p{5.2cm}p{8.4cm}}
+Final word count & \placeholder{Enter final word count} \\
+Turnitin similarity index & \placeholder{Enter similarity percentage} \\
+\end{tabular}
+
+\end{document}
