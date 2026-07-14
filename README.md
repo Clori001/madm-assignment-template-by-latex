@@ -1,5 +1,7 @@
 # Management Accounting Assignment LaTeX Template
 
+**English** | [中文](README.zh-CN.md)
+
 A clean LaTeX template for management accounting coursework.
 
 It includes:
