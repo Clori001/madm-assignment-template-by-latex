@@ -2,6 +2,8 @@
 
 **English** | [中文](README.zh-CN.md)
 
+![LaTeX](https://img.shields.io/badge/LaTeX-Template-008080?logo=latex&logoColor=white) ![XeLaTeX](https://img.shields.io/badge/Engine-XeLaTeX-3D6117?logo=latex&logoColor=white) ![Make](https://img.shields.io/badge/Build-Make-6D00CC?logo=gnu&logoColor=white) ![License MIT](https://img.shields.io/badge/License-MIT-green)
+
 A clean LaTeX template for management accounting coursework.
 
 It includes:

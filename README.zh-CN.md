@@ -2,6 +2,8 @@
 
 [English](README.md) | **中文**
 
+![LaTeX](https://img.shields.io/badge/LaTeX-Template-008080?logo=latex&logoColor=white) ![XeLaTeX](https://img.shields.io/badge/Engine-XeLaTeX-3D6117?logo=latex&logoColor=white) ![Make](https://img.shields.io/badge/Build-Make-6D00CC?logo=gnu&logoColor=white) ![License MIT](https://img.shields.io/badge/License-MIT-green)
+
 一个整洁、专业的管理会计课程作业 LaTeX 模板。
 
 模板包括：
